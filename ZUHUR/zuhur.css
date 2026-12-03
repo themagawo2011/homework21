@@ -1,0 +1,600 @@
+.s1 {
+  padding: 20px;
+  background-color: black;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 120px);
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+}
+.div {
+  width: 100%;
+  height: 100%;
+  border: 1px solid black;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.div1 {
+  grid-row: 2 span;
+  background-color: red;
+}
+.div2 {
+  grid-column: 2 span;
+  background-color: skyblue;
+}
+.div3 {
+  grid-column: 2 span;
+  background-color: goldenrod;
+}
+.div4 {
+  grid-column: 1 span;
+  grid-row: 2 span;
+  background-color: goldenrod;
+}
+.div5 {
+  grid-column: 2 span;
+  grid-row: 2 span;
+  background-color: white;
+}
+.div6 {
+  grid-row: 3 span;
+  background-color: red;
+}
+.div7 {
+  grid-row: 2 span;
+  background-color: white;
+}
+.div8 {
+  grid-column: 2 span;
+  background-color: red;
+}
+.div9 {
+  background-color: skyblue;
+}
+.s2 {
+}
+.div10 {
+  grid-column: 5 span;
+  background-color: rgb(189, 28, 135);
+}
+.div11 {
+  grid-column: 1 span;
+  grid-row: 3 span;
+  background-color: rgb(180, 48, 48);
+}
+.div12 {
+  grid-column: 2 span;
+  grid-row: 2 span;
+  background-color: rgb(161, 89, 89);
+}
+.div13 {
+  grid-column: 2 span;
+  grid-row: 1 span;
+  background-color: rgb(218, 32, 32);
+}
+.div14 {
+  background-color: rgb(163, 37, 212);
+  grid-row: 1 span;
+}
+.div15 {
+  background-color: skyblue;
+  grid-column: 1 span;
+}
+.div16 {
+  background-color: orange;
+  grid-column: 4 span;
+}
+.div17 {
+  background-color: violet;
+  grid-column: 3 span;
+}
+.div18 {
+  background-color: yellow;
+  grid-column: 2 span;
+}
+.div19 {
+  background-color: greenyellow;
+  grid-column: 5 span;
+}
+.div20 {
+  background-color: greenyellow;
+  grid-row: 2 span;
+}
+.div21 {
+  background-color: greenyellow;
+  grid-column: 4 span;
+}
+.div22 {
+  background-color: greenyellow;
+  grid-column: 2 span;
+}
+.div23 {
+  background-color: greenyellow;
+  grid-column: 2 span;
+}
+.div24 {
+  background-color: yellowgreen;
+  grid-column: 5 span;
+}
+.s2 {
+  padding: 20px;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 120px);
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+}
+.s3 {
+  padding: 20px;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(12, 40px);
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  color: white;
+}
+.div25 {
+  grid-row: 12 span;
+  background-color: yellow;
+}
+.div26 {
+  grid-row: 6 span;
+  background-color: yellow;
+}
+.div27 {
+  grid-row: 4 span;
+  background-color: yellow;
+}
+.div28 {
+  grid-row: 3 span;
+  background-color: yellow;
+}
+.div29 {
+  grid-row: 2 span;
+  background-color: yellow;
+}
+.div30 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div31 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div32 {
+  grid-row: 2 span;
+  background-color: yellow;
+}
+.div33 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div34 {
+  grid-row: 3 span;
+  background-color: yellow;
+}
+.div35 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div36 {
+  grid-row: 4 span;
+  background-color: yellow;
+}
+.div37 {
+  grid-row: 2 span;
+  background-color: yellow;
+}
+.div38 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div39 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div40 {
+  grid-row: 6 span;
+  background-color: yellow;
+}
+.div41 {
+  grid-row: 3 span;
+  background-color: yellow;
+}
+.div42 {
+  grid-row: 2 span;
+  background-color: yellow;
+}
+.div43 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div44 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div45 {
+  grid-row: 4 span;
+  background-color: yellow;
+}
+.div46 {
+  grid-row: 2 span;
+  background-color: yellow;
+}
+.div47 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div48 {
+  grid-row: 3 span;
+  background-color: yellow;
+}
+.div49 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div50 {
+  grid-row: 2 span;
+  background-color: yellow;
+}
+.div51 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.div52 {
+  grid-row: 1 span;
+  background-color: yellow;
+}
+.s4 {
+  padding: 20px;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(6, 70px);
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  color: white;
+}
+.div53 {
+  grid-column: 12 span;
+  background-color: yellow;
+}
+.div54 {
+  grid-column: 6 span;
+  background-color: yellow;
+}
+.div55 {
+  grid-column: 6 span;
+  background-color: yellow;
+}
+.div56 {
+  grid-column: 4 span;
+  background-color: yellow;
+}
+.div57 {
+  grid-column: 4 span;
+  background-color: yellow;
+}
+.div58 {
+  grid-column: 4 span;
+  background-color: yellow;
+}
+.div59 {
+  grid-column: 3 span;
+  background-color: yellow;
+}
+.div60 {
+  grid-column: 3 span;
+  background-color: yellow;
+}
+.div61 {
+  grid-column: 3 span;
+  background-color: yellow;
+}
+.div62 {
+  grid-column: 3 span;
+  background-color: yellow;
+}
+.div63 {
+  grid-column: 2 span;
+  background-color: yellow;
+}
+.div64 {
+  grid-column: 2 span;
+  background-color: yellow;
+}
+.div65 {
+  grid-column: 2 span;
+  background-color: yellow;
+}
+.div66 {
+  grid-column: 2 span;
+  background-color: yellow;
+}
+.div67 {
+  grid-column: 2 span;
+  background-color: yellow;
+}
+.div68 {
+  grid-column: 2 span;
+  background-color: yellow;
+}
+.div69 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+
+.div70 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div71 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div72 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div73 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div74 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div75 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div76 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div77 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div78 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div79 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.div80 {
+  grid-column: 1 span;
+  background-color: yellow;
+}
+.s5 {
+  padding: 20px;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(11, 40px);
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 5px;
+  color: white;
+}
+.div81 {
+  grid-column: 1 span;
+  background-color: rgb(228, 168, 40);
+}
+.div82 {
+  grid-column: 11 span;
+  background-color: rgb(228, 168, 40);
+}
+.div83 {
+  grid-column: 2 span;
+  background-color: rgb(228, 168, 40);
+}
+.div84 {
+  grid-column: 10 span;
+  background-color: rgb(228, 168, 40);
+}
+.div85 {
+  grid-column: 3 span;
+  background-color: rgb(228, 168, 40);
+}
+.div86 {
+  grid-column: 9 span;
+  background-color: rgb(228, 168, 40);
+}
+.div87 {
+  grid-column: 4 span;
+  background-color: rgb(228, 168, 40);
+}
+.div88 {
+  grid-column: 8 span;
+  background-color: rgb(228, 168, 40);
+}
+.div89 {
+  grid-column: 5 span;
+  background-color: rgb(228, 168, 40);
+}
+.div90 {
+  grid-column: 7 span;
+  background-color: rgb(228, 168, 40);
+}
+.div91 {
+  grid-column: 6 span;
+  background-color: rgb(228, 168, 40);
+}
+.div92 {
+  grid-column: 6 span;
+  background-color: rgb(228, 168, 40);
+}
+.div93 {
+  grid-column: 7 span;
+  background-color: rgb(228, 168, 40);
+}
+.div94 {
+  grid-column: 5 span;
+  background-color: rgb(228, 168, 40);
+}
+.div95 {
+  grid-column: 8 span;
+  background-color: rgb(228, 168, 40);
+}
+.div96 {
+  grid-column: 4 span;
+  background-color: rgb(228, 168, 40);
+}
+.div97 {
+  grid-column: 9 span;
+  background-color: rgb(228, 168, 40);
+}
+.div98 {
+  grid-column: 3 span;
+  background-color: rgb(228, 168, 40);
+}
+.div99 {
+  grid-column: 10 span;
+  background-color: rgb(228, 168, 40);
+}
+.div100 {
+  grid-column: 2 span;
+  background-color: rgb(228, 168, 40);
+}
+.div101 {
+  grid-column: 11 span;
+  background-color: rgb(228, 168, 40);
+}
+.div102 {
+  grid-column: 1 span;
+  background-color: rgb(228, 168, 40);
+}
+.s6 {
+  padding: 20px;
+  background-color: white;
+  color: darkviolet;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(4, 110px);
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+}
+.div103 {
+  grid-row: 2 span;
+  background-color: darkviolet;
+}
+.div104 {
+  grid-row: 1 span;
+  background-color: darkviolet;
+}
+.div105 {
+  grid-column: 2 span;
+  background-color: darkviolet;
+}
+.div106 {
+  grid-row: 1 span;
+  background-color: darkviolet;
+}
+.div107 {
+  grid-row: 2 span;
+  background-color: darkviolet;
+}
+.div108 {
+  grid-column: 2 span;
+  background-color: darkviolet;
+}
+.div109 {
+  grid-row: 2 span;
+  background-color: darkviolet;
+}
+.div110 {
+  grid-row: 1 span;
+  background-color: darkviolet;
+}
+.div111 {
+  grid-column: 2 span;
+  background-color: darkviolet;
+}
+.div112 {
+  grid-row: 2 span;
+  background-color: darkviolet;
+}
+.div113 {
+  grid-column: 2 span;
+  background-color: darkviolet;
+}
+.div114 {
+  grid-column: 1 span;
+  background-color: darkviolet;
+}
+.div115 {
+  grid-column: 1 span;
+  background-color: darkviolet;
+}
+.div116 {
+  grid-column: 2 span;
+  background-color: darkviolet;
+}
+.div117 {
+  grid-column: 1 span;
+  background-color: darkviolet;
+}
+
+.s7 {
+  margin: 40px;
+  display: grid;
+  gap: 100px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  justify-items: center;
+  align-items: center;
+}
+.div118 {
+  grid-row: 3 span;
+  flex-direction: column;
+  padding: 30px;
+  background-color: #eaeaea;
+}
+p {
+  color: #8f95a5;
+  font-size: 20px;
+}
+h3 {
+  align-self: flex-start;
+}
+button {
+  align-self: flex-start;
+  background-color: #263238;
+  color: white;
+  padding: 10px 40px;
+  margin-top: 20px;
+}
+.div119 {
+  grid-column: 1 span;
+  grid-row: 2 span;
+  flex-direction: column;
+  padding: 30px;
+  background-color: #eaeaea;
+}
+.div120 {
+  background-color:;
+  grid-column: 2 span;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #eaeaea;
+}
+.div20 p {
+  width: 30%;
+}
