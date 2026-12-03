@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.h1 {
+    text-align: center;
+    font-size: 32px;
+    color: black;
+    margin-bottom: 60px;
+}
+
+.div1 {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.div2 {
+    background-color: rgb(232, 232, 232);
+    border-radius: 6px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.div3 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.div4 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.div5 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.div6 {
+    background-color: rgb(232, 232, 232);
+    border-radius: 6px;
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.div7 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 220px;
+}
+
+.im1 {
+    width: 100%;
+    margin-bottom: auto;
+}
+
+.im2 {
+    width: 50%;
+    max-height: 170px;
+}
+
+.h2 {
+    font-size: 20px;
+    color: rgb(26, 26, 26);
+}
+
+.p1 {
+    line-height: 1.5;
+    color: rgb(138, 138, 153);
+}
+
+.bt1 {
+    width: fit-content;
+    padding: 12px 30px;
+    background-color: rgb(31, 41, 51);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 6px;
+}
+
+.bt1:hover {
+    background-color: rgb(58, 70, 82);
+}
