@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    padding: 50px 8%;
+    min-width: 900px;
+    max-width: 900px;
+}
+
+
+.a1 {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.a1 h1 {
+    font-size: 30px;
+    color: #171717;
+}
+
+.a2 {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 12px;
+}
+
+.a3 {
+    background: #eaeaea;
+    border-radius: 9px;
+    padding: 28px;
+    grid-row: span 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.a3 img {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+.a3 h2,
+.a5 h2,
+.a6 h2,
+.a8 h2 {
+    font-size: 21px;
+    color: #263238;
+    margin-bottom: 12px;
+}
+
+.a3 p,
+.a5 p,
+.a6 p,
+.a8 p {
+    color: #92999e;
+    font-size: 13px;
+    line-height: 19px;
+    margin-bottom: 15px;
+}
+
+.a3 button,
+.a5 button,
+.a6 button,
+.a8 button {
+    width: 160px;
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background: #263238;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.a4 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.a5,
+.a6 {
+    background: #eaeaea;
+    border-radius: 9px;
+    padding: 25px;
+}
+
+.a5 img,
+.a6 img {
+    width: 100%;
+    height: 145px;
+    margin-bottom: 12px;
+}
+
+.a7 {
+    grid-column: span 2;
+    background: #eaeaea;
+    border-radius: 9px;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.a8 {
+    width: 100%;
+}
+
+.a7 img {
+    width: 100%;
+    height: 160px;
+}
+img{
+    width: auto;
+    height: auto;
+}
